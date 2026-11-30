@@ -20,8 +20,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# minor change - 
-print("ok")
 
 @dataclass
 class Step:
@@ -67,6 +65,7 @@ def run(step: Step) -> bool:
 
 
 def main() -> int:
+    print("ok")
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--fix", action="store_true", help="napraw formatowanie")
     parser.add_argument(

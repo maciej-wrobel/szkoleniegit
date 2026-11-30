@@ -20,6 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# minor change - 
+print("ok")
 
 @dataclass
 class Step:

@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-echo "Hello, world!"
+echo "Hello, world! wth"
